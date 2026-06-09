@@ -1,0 +1,19 @@
+[project]
+name = "github-mcp"
+version = "0.1.0"
+description = "MCP server for DevOps incident triage over the GitHub REST API"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp>=2.4.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "respx>=0.23.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
