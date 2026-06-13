@@ -9,3 +9,7 @@ wheels/
 
 # Virtual environments
 .venv
+.coverage
+.env
+.env.*
+!.env.example
